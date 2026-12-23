@@ -1,0 +1,71 @@
+.pattern,
+.dots {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.dots {
+  background-image: radial-gradient(rgba(174, 185, 204, 0.2) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.top {
+  mask-image: linear-gradient(to bottom, #000, transparent);
+}
+
+.bottom {
+  mask-image: linear-gradient(to top, #000, transparent);
+}
+
+.network {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  mask-image: linear-gradient(to right, transparent, #000 35%);
+}
+
+.hero {
+  right: -40px;
+  width: 62%;
+  height: 760px;
+  background-image: url("/images/patterns/network-hero.svg");
+  opacity: 0.32;
+}
+
+.agencies {
+  width: 100%;
+  background-image: url("/images/patterns/network-agencies.svg");
+  opacity: 0.1;
+}
+
+.contact {
+  background-image: url("/images/patterns/network-contact.svg");
+  opacity: 0.14;
+}
+
+.case-study {
+  width: 55%;
+  background-image: url("/images/patterns/network-case-study.svg");
+  opacity: 0.22;
+}
+
+@media (max-width: 720px) {
+  .network {
+    width: 130%;
+  }
+
+  .hero {
+    height: 100%;
+    opacity: 0.16;
+  }
+
+  .case-study {
+    opacity: 0.12;
+  }
+}

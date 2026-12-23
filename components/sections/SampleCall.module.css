@@ -1,0 +1,94 @@
+.card {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: min(372px, 92%);
+  border: 1px solid rgba(243, 245, 249, 0.2);
+  border-radius: 12px;
+  background: #0f192b;
+  box-shadow: 0 24px 60px rgba(3, 7, 14, 0.55);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--line-dark);
+  color: var(--on-dark-muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.bars {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 20px;
+}
+
+.bars span {
+  width: 3px;
+  border-radius: 2px;
+  background: var(--amber);
+  animation: bar 1.3s ease-in-out infinite;
+}
+
+.lines {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 18px;
+}
+
+.lines li {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 10px;
+  color: #c9d1df;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.who {
+  color: var(--on-dark-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.lines .agent {
+  color: var(--on-dark);
+}
+
+.agent .who {
+  color: var(--amber);
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-top: 1px solid var(--line-dark);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.status svg {
+  color: var(--amber);
+}
+
+@keyframes bar {
+  50% {
+    transform: scaleY(0.4);
+  }
+}
+
+@media (max-width: 720px) {
+  .card {
+    left: 12px;
+    width: min(326px, 92%);
+  }
+}

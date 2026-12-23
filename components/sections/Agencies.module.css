@@ -1,0 +1,83 @@
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 1.7vw, 22px);
+}
+
+.intro h2 {
+  max-width: 900px;
+  font-size: clamp(36px, 4.69vw, 60px);
+}
+
+.intro h2 span {
+  display: block;
+}
+
+.intro p {
+  max-width: 720px;
+  color: var(--on-dark-muted);
+  font-size: clamp(16px, 1.48vw, 19px);
+}
+
+.columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(36px, 5.6vw, 72px);
+}
+
+.sell {
+  flex: 1.25 1 min(440px, 100%);
+  min-width: 0;
+}
+
+.sell ul {
+  margin-top: 16px;
+}
+
+.sell li {
+  padding: 16px 0;
+  border-top: 1px solid var(--line-dark);
+}
+
+.terms {
+  display: flex;
+  flex: 1 1 min(360px, 100%);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  min-width: 0;
+  padding: clamp(22px, 2.8vw, 36px);
+  border: 1px solid var(--line-dark);
+  border-radius: 12px;
+  background: var(--navy-raised);
+}
+
+.terms ul {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.terms li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.terms li svg {
+  color: var(--amber);
+}
+
+.button {
+  margin-top: auto;
+}
+
+@media (max-width: 720px) {
+  .sell li {
+    padding: 13px 0;
+  }
+
+  .button {
+    width: 100%;
+  }
+}

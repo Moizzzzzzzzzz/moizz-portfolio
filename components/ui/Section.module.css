@@ -1,0 +1,57 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding-inline: var(--gutter);
+}
+
+.white {
+  background: #fff;
+}
+
+.soft {
+  background: var(--soft);
+}
+
+.navy {
+  background: var(--navy);
+  color: var(--on-dark);
+}
+
+.large {
+  padding-block: clamp(64px, 8.75vw, 112px);
+}
+
+.medium {
+  padding-block: clamp(58px, 7.8vw, 100px);
+}
+
+.small {
+  padding-block: clamp(44px, 5.6vw, 72px);
+}
+
+.inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(28px, 4vw, 52px);
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* Content rises as it scrolls in. Browsers without scroll timelines show it at rest. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .inner {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 260px;
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}

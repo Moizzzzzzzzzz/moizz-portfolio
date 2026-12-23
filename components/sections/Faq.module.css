@@ -1,0 +1,21 @@
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(20px, 5vw, 64px);
+}
+
+.layout h2 {
+  flex: 1 1 260px;
+}
+
+.list {
+  flex: 2.2 1 min(520px, 100%);
+  min-width: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.list p {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: clamp(16px, 1.33vw, 17px);
+}

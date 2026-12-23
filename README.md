@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# moizzz.dev
 
-## Getting Started
+Portfolio of Abdul Moizz, AI engineer and full-stack developer. Built with Next.js (App Router), TypeScript and CSS Modules. Every page is static.
 
-First, run the development server:
+## Run it
+
+Needs Node.js 20.9 or newer.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Command | What it does |
+| --- | --- |
+| `npm run build` | Production build |
+| `npm start` | Serve the production build |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | TypeScript |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+GitHub Actions runs lint, typecheck and build on every push to `main` and on every pull request.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Structure
 
-## Learn More
+```
+app/                     Routes, fonts, global styles, SEO files
+  page.tsx               Home page: the order of the sections
+  work/[slug]/page.tsx   Case-study template
+components/
+  layout/                Header and footer
+  sections/              One component per home-page section
+  case-study/            Parts of the case-study page
+  ui/                    Button, Tag, Icon, Section, Accordion, Pattern
+content/                 All text and links. Start here to change wording.
+  site.ts                Name, email, WhatsApp, LinkedIn, navigation
+  home.ts                Text for every home-page section
+  projects.ts            Project cards
+  case-studies.ts        Case-study pages
+public/images/           Photo, project pictures, background patterns
+```
 
-To learn more about Next.js, take a look at the following resources:
+Each component has its styles beside it in a `.module.css` file. Colors, fonts and spacing are variables at the top of `app/globals.css`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Common changes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Edit text or contact details:** change the files in `content/`. No component needs to change.
 
-## Deploy on Vercel
+**Replace the photo:** overwrite `public/images/abdul-moizz.webp` with a cut-out that has a transparent background. It should be portrait, about 2:3, with the head near the top. The same photo is in the link preview, `public/images/og.png` (1200 x 630), so replace that too.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Replace a project picture:** overwrite the file in `public/images/work/`. Cards use 16:9 (1600 x 900). When real screenshots replace the designs, also remove the "Interface designs shown with sample data" line in `Work.tsx` and `CaseStudyBody.tsx`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Add a case study:** add an entry to `content/case-studies.ts` with the same `slug` as the project in `content/projects.ts`. The page, the card link, the sitemap and the "Next case study" link follow from that. Until then the card shows "Ask about this project", which opens WhatsApp.
+
+## Deploy
+
+Import the repository in Vercel. It needs no settings or environment variables. Then add `moizzz.dev` under Domains.
+
+## Fonts
+
+Space Grotesk and Inter are self-hosted under the SIL Open Font License. The license texts are in `app/fonts/`.
