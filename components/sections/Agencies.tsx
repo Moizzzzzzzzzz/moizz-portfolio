@@ -1,51 +1,50 @@
-import { Button } from "@/components/ui/Button";
-import { Icon } from "@/components/ui/Icon";
-import { Pattern } from "@/components/ui/Pattern";
-import { Section } from "@/components/ui/Section";
+import { Sentences } from "@/components/ui/Sentences";
+import { WhatsAppLink } from "@/components/ui/ContactLink";
 import { agencies } from "@/content/home";
-import { whatsappHref } from "@/content/site";
-import { PartnershipSteps } from "./PartnershipSteps";
 import styles from "./Agencies.module.css";
 
 export function Agencies() {
   return (
-    <Section id="agencies" tone="navy" spacing="large" background={<Pattern network="agencies" />}>
-      <div className={styles.intro}>
-        <h2>
-          {agencies.headline.map((line) => (
-            <span key={line}>{line} </span>
-          ))}
+    <section id="agencies" className="field">
+      <div className={`page ${styles.agencies}`}>
+        <h2 className={`display ${styles.title}`}>
+          <Sentences text={agencies.headline} />
         </h2>
-        <p>{agencies.text}</p>
-      </div>
-      <div>
-        <h3>How it works</h3>
-        <PartnershipSteps />
-      </div>
-      <div className={styles.columns}>
-        <div className={styles.sell}>
-          <h3>What agencies can sell with me</h3>
-          <ul>
-            {agencies.sell.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-        </div>
-        <div className={styles.terms}>
-          <h3>How we work together</h3>
-          <ul>
-            {agencies.terms.map(({ icon, text }) => (
-              <li key={text}>
-                <Icon name={icon} size={24} />
-                {text}
+        <p className={`lead ${styles.lead}`}>{agencies.text}</p>
+
+        {/* The upper row is what the client sees, the lower row is what I do out of sight. */}
+        <div className={styles.lanes}>
+          <p className={styles.front}>Your client sees</p>
+          <p className={styles.behind}>Behind the scenes</p>
+          <ol>
+            {agencies.steps.map(({ who, text, owner }, index) => (
+              <li key={text} className={styles[owner]} style={{ gridColumn: index + 1 }}>
+                {who} {text}
               </li>
             ))}
-          </ul>
-          <Button href={whatsappHref()} icon="chat" className={styles.button}>
-            Talk about a partnership
-          </Button>
+          </ol>
+        </div>
+
+        <div className={styles.columns}>
+          <div>
+            <h3 className="heading">What agencies can sell with me</h3>
+            <ul>
+              {agencies.sell.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3 className="heading">How we work together</h3>
+            <ul>
+              {agencies.terms.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <WhatsAppLink className={`button ${styles.button}`}>Talk about a partnership</WhatsAppLink>
+          </div>
         </div>
       </div>
-    </Section>
+    </section>
   );
 }

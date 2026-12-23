@@ -1,21 +1,27 @@
-.layout {
-  display: flex;
-  flex-wrap: wrap;
-  gap: clamp(20px, 5vw, 64px);
+.faq {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 32px clamp(32px, 6vw, 112px);
+  padding-block: calc(var(--space) / 3) var(--space);
 }
 
-.layout h2 {
-  flex: 1 1 260px;
+.faq h2,
+.faq dt {
+  color: var(--green);
 }
 
-.list {
-  flex: 2.2 1 min(520px, 100%);
-  min-width: 0;
-  border-bottom: 1px solid var(--line);
+.faq dl {
+  display: grid;
+  gap: 32px;
 }
 
-.list p {
-  max-width: 620px;
-  color: var(--muted);
-  font-size: clamp(16px, 1.33vw, 17px);
+.faq dd {
+  max-width: 38em;
+  margin-top: 8px;
+}
+
+@media (max-width: 960px) {
+  .faq {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

@@ -23,20 +23,22 @@ GitHub Actions runs lint, typecheck and build on every push to `main` and on eve
 ## Structure
 
 ```
-app/                     Routes, fonts, global styles, SEO files
+app/                     Routes, font, global styles, SEO files
   page.tsx               Home page: the order of the sections
-  work/[slug]/page.tsx   Case-study template
+  work/[slug]/page.tsx   Case-study page
 components/
   layout/                Header and footer
   sections/              One component per home-page section
-  case-study/            Parts of the case-study page
-  ui/                    Button, Tag, Icon, Section, Accordion, Pattern
+  case-study/            The case-study page
+  ui/                    Small shared pieces
 content/                 All text and links. Start here to change wording.
   site.ts                Name, email, WhatsApp, LinkedIn, navigation
   home.ts                Text for every home-page section
-  projects.ts            Project cards
+  sample-call.json       Timing and waveform of the sample call
+  projects.ts            Projects
   case-studies.ts        Case-study pages
-public/images/           Photo, project pictures, background patterns
+public/audio/            The sample call
+public/images/           Photo and project pictures
 ```
 
 Each component has its styles beside it in a `.module.css` file. Colors, fonts and spacing are variables at the top of `app/globals.css`.
@@ -45,16 +47,18 @@ Each component has its styles beside it in a `.module.css` file. Colors, fonts a
 
 **Edit text or contact details:** change the files in `content/`. No component needs to change.
 
-**Replace the photo:** overwrite `public/images/abdul-moizz.webp` with a cut-out that has a transparent background. It should be portrait, about 2:3, with the head near the top. The same photo is in the link preview, `public/images/og.png` (1200 x 630), so replace that too.
+**Replace the photo:** overwrite `public/images/abdul-moizz.webp` with a cut-out that has a transparent background, and update its `width` and `height` in `Hero.tsx` and `About.tsx`. The same photo is in the link preview, `public/images/og.png` (1200 x 630).
 
-**Replace a project picture:** overwrite the file in `public/images/work/`. Cards use 16:9 (1600 x 900). When real screenshots replace the designs, also remove the "Interface designs shown with sample data" line in `Work.tsx` and `CaseStudyBody.tsx`.
+**Replace a project picture:** overwrite the file in `public/images/work/` (16:9). DocuMind shows the real app. The others are designs, and their caption says so: remove it in `Work.tsx` when real screenshots replace them.
 
-**Add a case study:** add an entry to `content/case-studies.ts` with the same `slug` as the project in `content/projects.ts`. The page, the card link, the sitemap and the "Next case study" link follow from that. Until then the card shows "Ask about this project", which opens WhatsApp.
+**Change the sample call:** replace the MP3 in `public/audio/`, then update the timing and peaks in `content/sample-call.json` and the words in `content/home.ts`.
+
+**Add a case study:** add an entry to `content/case-studies.ts` with the same `slug` as the project in `content/projects.ts`. The page, the project link, the sitemap and the "Next case study" link follow from that. Until then the project shows "Ask about this project", which opens WhatsApp.
 
 ## Deploy
 
 Import the repository in Vercel. It needs no settings or environment variables. Then add `moizzz.dev` under Domains.
 
-## Fonts
+## Font and voices
 
-Space Grotesk and Inter are self-hosted under the SIL Open Font License. The license texts are in `app/fonts/`.
+Mona Sans is self-hosted under the SIL Open Font License. The license text is in `app/fonts/`. The voices in the sample call are synthetic, made with Kokoro (Apache 2.0).

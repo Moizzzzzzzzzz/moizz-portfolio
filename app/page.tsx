@@ -3,10 +3,10 @@ import { Agencies } from "@/components/sections/Agencies";
 import { Contact } from "@/components/sections/Contact";
 import { Faq } from "@/components/sections/Faq";
 import { Hero } from "@/components/sections/Hero";
-import { Process } from "@/components/sections/Process";
+import { Method } from "@/components/sections/Method";
 import { Production } from "@/components/sections/Production";
+import { SampleCall } from "@/components/sections/SampleCall";
 import { Services } from "@/components/sections/Services";
-import { TechStack } from "@/components/sections/TechStack";
 import { Work } from "@/components/sections/Work";
 import { site } from "@/content/site";
 
@@ -26,12 +26,12 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
       <Hero />
-      <Services />
-      <Agencies />
+      <SampleCall />
       <Production />
       <Work />
-      <Process />
-      <TechStack />
+      <Agencies />
+      <Services />
+      <Method />
       <About />
       <Faq />
       <Contact />

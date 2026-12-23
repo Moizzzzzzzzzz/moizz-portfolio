@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { CaseStudyHero } from "@/components/case-study/CaseStudyHero";
-import { CaseStudyBody } from "@/components/case-study/CaseStudyBody";
+import { CaseStudyView } from "@/components/case-study/CaseStudyView";
 import { Contact } from "@/components/sections/Contact";
 import { caseStudies, getCaseStudy, getNextCaseStudy } from "@/content/case-studies";
 
@@ -30,8 +29,7 @@ export default async function CaseStudyPage({ params }: Props) {
   if (!study) notFound();
   return (
     <>
-      <CaseStudyHero study={study} />
-      <CaseStudyBody study={study} next={getNextCaseStudy(study.slug)} />
+      <CaseStudyView study={study} next={getNextCaseStudy(study.slug)} />
       <Contact />
     </>
   );

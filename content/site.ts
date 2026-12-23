@@ -22,10 +22,9 @@ export function whatsappHref(message?: string) {
 }
 
 export const nav = [
-  { label: "Services", href: "/#services" },
-  { label: "For agencies", href: "/#agencies" },
   { label: "Work", href: "/#work" },
-  { label: "Process", href: "/#process" },
+  { label: "For agencies", href: "/#agencies" },
+  { label: "Services", href: "/#services" },
   { label: "About", href: "/#about" },
   { label: "Contact", href: "/#contact" },
 ] as const;

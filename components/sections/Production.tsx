@@ -1,61 +1,47 @@
-import { Icon, type IconName } from "@/components/ui/Icon";
-import { Section } from "@/components/ui/Section";
-import { Tag } from "@/components/ui/Tag";
-import { production, type Channel } from "@/content/home";
+import { Sentences } from "@/components/ui/Sentences";
+import { production } from "@/content/home";
 import styles from "./Production.module.css";
-
-const channelIcon: Record<Channel, IconName> = { Voice: "voice", WhatsApp: "chat", Chat: "chat" };
 
 export function Production() {
   return (
-    <Section id="production" tone="soft">
-      <div className={styles.intro}>
-        <h2>In production right now</h2>
-        <p>{production.intro}</p>
+    <section id="production" className="page section">
+      <h2 className={`title ${styles.title}`}>
+        <Sentences text={production.headline} />
+      </h2>
+      <div className={styles.columns}>
+        <p className="lead">{production.intro}</p>
+        <table className={styles.agents}>
+          <thead>
+            <tr>
+              <th scope="col">Agent</th>
+              <th scope="col">What it does</th>
+              <th scope="col">Channel</th>
+            </tr>
+          </thead>
+          <tbody>
+            {production.agents.map(({ name, channels, text }) => (
+              <tr key={name}>
+                <th scope="row">{name}</th>
+                <td>{text}</td>
+                <td>{channels.join(" and ")}</td>
+              </tr>
+            ))}
+            <tr>
+              <th scope="row" colSpan={3}>
+                {production.more}
+              </th>
+            </tr>
+          </tbody>
+        </table>
       </div>
       <div className={styles.columns}>
-        <div className={styles.agents}>
-          <div className={styles.grid}>
-            {production.agents.map(({ name, channels, text }) => (
-              <article key={name} className={styles.card}>
-                <div className={styles.cardTop}>
-                  <h3>{name}</h3>
-                  <ul>
-                    {channels.map((channel) => (
-                      <Tag key={channel} icon={channelIcon[channel]}>
-                        {channel}
-                      </Tag>
-                    ))}
-                  </ul>
-                </div>
-                <p>{text}</p>
-              </article>
-            ))}
-          </div>
-          <p className={styles.more}>{production.more}</p>
-        </div>
-        <div className={styles.side}>
-          <div>
-            <h3>What I did</h3>
-            <ul className={styles.did}>
-              {production.did.map((item) => (
-                <li key={item}>
-                  <Icon name="check" strokeWidth={2} />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <dl className={styles.results}>
-            {production.results.map(({ value, label }) => (
-              <div key={label}>
-                <dt>{label}</dt>
-                <dd>{value}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
+        <h3 className="heading">What I did</h3>
+        <ul className={styles.did}>
+          {production.did.map((item) => (
+            <li key={item}>{item}.</li>
+          ))}
+        </ul>
       </div>
-    </Section>
+    </section>
   );
 }

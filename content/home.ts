@@ -1,63 +1,51 @@
-import type { GlyphName } from "@/components/ui/ServiceGlyph";
-import type { IconName } from "@/components/ui/Icon";
-
 export const hero = {
   headline: "AI agents and custom software that run your business every day.",
   intro:
     "I'm Abdul Moizz, an AI engineer and full-stack developer from Islamabad. I build voice and WhatsApp agents, CRMs and AI-integrated apps, and keep them running after launch.",
-  proof: "7 AI agents I built run daily in production for an EU company.",
-  chips: ["Voice agents", "WhatsApp agents", "RAG", "CRM", "Custom software"],
 };
 
+/** Text for public/audio/sample-call.mp3. The timing and waveform are in sample-call.json. */
 export const sampleCall = {
+  title: "Hear an agent book an appointment",
+  note: "Sample call with synthetic voices, 13 seconds.",
   lines: [
     { who: "Caller", text: "Hi, can I book an appointment for Thursday?" },
-    { who: "Agent", text: "Thursday has 11:30 or 4:00 free. Which works for you?" },
+    { who: "Agent", text: "Thursday has 11:30 or 4:00 free. Which works for you?", did: "Checked the calendar" },
     { who: "Caller", text: "4:00, please." },
-    { who: "Agent", text: "Done. You're booked for Thursday at 4:00. I've sent a confirmation on WhatsApp." },
+    {
+      who: "Agent",
+      text: "Done. You're booked for Thursday at 4:00. I've sent a confirmation on WhatsApp.",
+      did: "Saved the booking and sent the WhatsApp message",
+    },
   ],
-  status: "Booked · WhatsApp confirmation sent",
 };
 
-export const figures = [
-  { value: "7", label: "AI agents running in production" },
-  { value: "3", label: "channels: voice, WhatsApp and chat" },
-  { value: "5", label: "AI products I designed and shipped myself" },
-  { value: "End to end", label: "scope, build, deploy, monitor" },
-];
-
-export const services: { title: string; text: string; example?: string; glyph: GlyphName }[] = [
+export const services: { title: string; text: string; example?: string }[] = [
   {
     title: "AI voice agents",
     text: "Answer calls 24/7, book appointments, qualify leads, and hand off to a human when needed.",
     example: "a receptionist agent that books appointments and confirms on WhatsApp.",
-    glyph: "voice",
   },
   {
     title: "WhatsApp and chat agents",
     text: "Answer customer questions, chase follow-ups, confirm orders and collect information inside WhatsApp or on your website.",
-    glyph: "chat",
   },
   {
     title: "CRM and custom software",
     text: "CRMs, internal tools and dashboards built around how your team actually works.",
     example: "task reminders, task assignment and client queries in one place for an accounting firm.",
-    glyph: "crm",
   },
   {
     title: "AI-integrated apps",
     text: "Web apps (Next.js + FastAPI) with AI built in: assistants, smart search, document analysis, automated reports.",
-    glyph: "app",
   },
   {
     title: "Business and workflow automation",
     text: "Remove repetitive work like data entry, invoice processing, lead qualification, reminders and reporting.",
-    glyph: "workflow",
   },
   {
     title: "Document AI (RAG)",
     text: "Assistants that answer from your documents and show the exact source and page for every answer.",
-    glyph: "document",
   },
 ];
 
@@ -67,7 +55,7 @@ export const servicesNote =
 export type StepOwner = "agency" | "both" | "me";
 
 export const agencies = {
-  headline: ["Your clients ask for AI.", "I build it under your brand."],
+  headline: "Your clients ask for AI. I build it under your brand.",
   text: "If you run a software or marketing agency, I can be your behind-the-scenes AI engineer. You keep the client and the brand. I scope, build, test and deliver the AI part, and stay on for support.",
   steps: [
     { who: "You", text: "bring the client need", owner: "agency" },
@@ -84,11 +72,11 @@ export const agencies = {
     "Document assistants (RAG) for law firms, consultancies and education",
   ],
   terms: [
-    { icon: "lock", text: "NDA and white-label: your brand, your client relationship" },
-    { icon: "flag", text: "Fixed-price projects with clear milestones, or a monthly retainer" },
-    { icon: "shield", text: "I never contact your clients directly" },
-    { icon: "document", text: "Regular progress updates and documented handover" },
-  ] satisfies { icon: IconName; text: string }[],
+    "NDA and white-label: your brand, your client relationship",
+    "Fixed-price projects with clear milestones, or a monthly retainer",
+    "I never contact your clients directly",
+    "Regular progress updates and documented handover",
+  ],
 };
 
 export type Channel = "Voice" | "WhatsApp" | "Chat";
@@ -98,8 +86,9 @@ export const production: {
   agents: { name: string; channels: Channel[]; text: string }[];
   more: string;
   did: string[];
-  results: { value: string; label: string }[];
+  headline: string;
 } = {
+  headline: "7 agents in production. 200+ calls handled. 25+ appointments booked.",
   intro:
     "Since August 2026 I've been designing, building and running AI agents on contract for an EU company. They handle calls, sales, hiring and support every day.",
   agents: [
@@ -108,16 +97,12 @@ export const production: {
     { name: "HR agent", channels: ["Voice", "WhatsApp"], text: "Screens candidates, books interview meetings and helps with onboarding." },
     { name: "Support agent", channels: ["Chat", "WhatsApp"], text: "Answers students' and interns' questions about their internship and stay." },
   ],
-  more: "+ 3 more agents in production",
+  more: "3 more agents in production",
   did: [
     "Scoped each system with the team, planned milestones and delivered on time",
     "Built the agent workflows with LangGraph and FastAPI, with RAG for company knowledge",
     "Connected voice (Vapi) and WhatsApp (Meta Cloud API) to scheduling tools and the database (Supabase)",
     "Deployed with Docker and GitHub Actions, monitored and fixed issues in production",
-  ],
-  results: [
-    { value: "200+", label: "calls handled" },
-    { value: "25+", label: "appointments booked" },
   ],
 };
 

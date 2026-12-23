@@ -6,16 +6,11 @@ import { Header } from "@/components/layout/Header";
 import { site } from "@/content/site";
 import "./globals.css";
 
-const inter = localFont({
-  src: "./fonts/inter-latin.woff2",
-  weight: "100 900",
-  variable: "--font-inter",
-});
-
-const spaceGrotesk = localFont({
-  src: "./fonts/space-grotesk-latin.woff2",
-  weight: "300 700",
-  variable: "--font-space-grotesk",
+const monaSans = localFont({
+  src: "./fonts/mona-sans-latin.woff2",
+  weight: "200 900",
+  declarations: [{ prop: "font-stretch", value: "75% 125%" }],
+  variable: "--font-mona-sans",
 });
 
 export const metadata: Metadata = {
@@ -34,11 +29,11 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", images: ["/images/og.png"] },
 };
 
-export const viewport: Viewport = { themeColor: "#0B1220" };
+export const viewport: Viewport = { themeColor: "#06402B" };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`} data-scroll-behavior="smooth">
+    <html lang="en" className={monaSans.variable} data-scroll-behavior="smooth">
       <body>
         <Header />
         <main id="top">{children}</main>

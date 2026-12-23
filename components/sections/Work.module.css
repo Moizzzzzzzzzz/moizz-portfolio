@@ -1,40 +1,144 @@
-.intro {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(10px, 1.1vw, 14px);
+.featured {
+  margin-top: clamp(32px, 4vw, 64px);
 }
 
-.intro p {
-  color: var(--muted);
-  font-size: clamp(15px, 1.33vw, 17px);
+.featured img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.featured figcaption {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr) minmax(0, 3fr);
+  gap: 12px clamp(24px, 4vw, 72px);
+  margin-top: 24px;
+}
+
+.featuredTitle {
+  color: var(--green);
+  font-size: clamp(30px, 3.4vw, 56px);
+  font-stretch: 110%;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
 }
 
 .group {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(16px, 1.7vw, 22px);
+  margin-top: clamp(64px, 8vw, 128px);
+  padding-bottom: 20px;
 }
 
-.group > h3 {
-  font-size: clamp(21px, 2vw, 26px);
+.row {
+  border-top: 1px solid var(--rule);
 }
 
-.cards {
+.row:last-of-type {
+  border-bottom: 1px solid var(--rule);
+}
+
+.row summary {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
   gap: 24px;
+  padding: clamp(18px, 1.9vw, 30px) 0;
+  color: var(--green);
+  cursor: pointer;
+  list-style: none;
 }
 
-/* On phones each group becomes one row that you swipe. */
-@media (max-width: 720px) {
-  .cards {
-    flex-wrap: nowrap;
-    gap: 14px;
-    margin: 0 calc(var(--gutter) * -1);
-    padding: 0 var(--gutter) 8px;
-    overflow-x: auto;
-    scroll-padding-left: var(--gutter);
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
+.row summary::-webkit-details-marker {
+  display: none;
+}
+
+.row h4 {
+  font-size: clamp(23px, 2.9vw, 48px);
+  font-stretch: 108%;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.row summary:hover h4 {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.14em;
+}
+
+.sign {
+  position: relative;
+  flex: none;
+  width: clamp(18px, 1.7vw, 26px);
+  aspect-ratio: 1;
+}
+
+.sign::before,
+.sign::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - 1px);
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: currentColor;
+}
+
+.sign::after {
+  transform: rotate(90deg);
+}
+
+.row[open] .sign::after {
+  display: none;
+}
+
+.body {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 24px clamp(24px, 4vw, 72px);
+  padding-bottom: clamp(36px, 4.5vw, 72px);
+}
+
+.body figure {
+  order: 0;
+}
+
+.body img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+
+.body figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 960px) {
+  .featured figcaption,
+  .body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .featured img {
+    width: calc(100% + 2 * var(--gutter));
+    max-width: none;
+    margin-inline: calc(var(--gutter) * -1);
+    border-radius: 0;
+  }
+}
+
+/* On phones, zoom in on the answer and its sources. */
+@media (max-width: 640px) {
+  .featured img {
+    aspect-ratio: 1.1;
+    object-fit: cover;
+    object-position: 77% 0;
   }
 }

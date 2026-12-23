@@ -1,13 +1,14 @@
-import { Button } from "@/components/ui/Button";
-import { Section } from "@/components/ui/Section";
+import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <Section id="not-found" tone="navy">
-      <h1 style={{ fontSize: "clamp(38px, 4.7vw, 60px)", lineHeight: 1.05 }}>This page doesn&apos;t exist.</h1>
-      <div>
-        <Button href="/">Back to the home page</Button>
-      </div>
-    </Section>
+    <section className="page" style={{ paddingBlock: "12vh 20vh" }}>
+      <h1 className="display">This page doesn&apos;t exist.</h1>
+      <p style={{ marginTop: 32 }}>
+        <Link href="/" className="link">
+          Go to the home page
+        </Link>
+      </p>
+    </section>
   );
 }

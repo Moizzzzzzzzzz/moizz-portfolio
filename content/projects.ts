@@ -10,8 +10,8 @@ export type Project = {
 };
 
 /*
- * A card links to /work/<slug> once a case study with the same slug exists in
- * content/case-studies.ts. Until then it offers a WhatsApp link instead.
+ * A project links to /work/<slug> once a case study with the same slug exists in
+ * content/case-studies.ts. Until then it shows a WhatsApp link instead.
  */
 export const clientProjects: Project[] = [
   {
@@ -44,19 +44,21 @@ export const clientProjects: Project[] = [
   },
 ];
 
+/** Shown large above the lists. The picture is the real app, not a design. */
+export const featuredProduct: Project = {
+  slug: "documind",
+  title: "DocuMind",
+  meta: "RAG, full-stack, 6 weeks",
+  outcome: "Multi-document research assistant. Every answer cites the exact source file and page.",
+  tags: ["FastAPI + React", "LangChain RAG", "FAISS", "Docker"],
+  image: { src: "/images/work/documind-app.webp", alt: "DocuMind answering a question, with the source files, page numbers and match scores listed below" },
+};
+
 export const ownProducts: Project[] = [
-  {
-    slug: "documind",
-    title: "DocuMind",
-    meta: "RAG, full-stack · 6 weeks",
-    outcome: "Multi-document research assistant. Every answer cites the exact source file and page.",
-    tags: ["FastAPI + React", "LangChain RAG", "FAISS", "Docker"],
-    image: { src: "/images/work/documind.webp", alt: "Answer with numbered citations beside the highlighted source page" },
-  },
   {
     slug: "autoanalyst",
     title: "AutoAnalyst",
-    meta: "Agents · 4 weeks",
+    meta: "Agents, 4 weeks",
     outcome: "Upload a CSV and get a full analysis.",
     tags: ["LangGraph", "FastAPI", "Docker", "CI/CD"],
     image: { src: "/images/work/autoanalyst.webp", alt: "Sales analysis with a monthly chart, a correlation grid and agent status" },
@@ -64,7 +66,7 @@ export const ownProducts: Project[] = [
   {
     slug: "lexai",
     title: "LexAI",
-    meta: "RAG + agents · 3 weeks",
+    meta: "RAG + agents, 3 weeks",
     outcome:
       "Contract review agent. Flags risks by priority (critical, high, medium), cites the exact section and suggests revision language.",
     tags: ["RAG", "Agents", "Contract review"],

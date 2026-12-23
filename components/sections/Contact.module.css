@@ -1,72 +1,46 @@
-.layout {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: clamp(32px, 4.4vw, 56px);
+.contact {
+  padding-block: clamp(72px, 9vw, 152px) clamp(56px, 6vw, 104px);
 }
 
-.copy {
-  display: flex;
-  flex: 1.6 1 min(520px, 100%);
-  flex-direction: column;
-  align-items: flex-start;
-  gap: clamp(18px, 1.9vw, 24px);
-  min-width: 0;
+.heading {
+  margin-bottom: 12px;
+  font-size: clamp(26px, 2.6vw, 42px);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
 }
 
-.copy h2 {
-  max-width: 680px;
-  font-size: clamp(38px, 4.69vw, 60px);
+.contact :global(.lead) {
+  color: var(--green-soft);
 }
 
-.copy p {
-  max-width: 540px;
-  color: var(--on-dark-muted);
-  font-size: clamp(17px, 1.48vw, 19px);
-}
-
-.buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  padding-top: 8px;
-}
-
-.details {
-  display: flex;
-  flex: 0 1 300px;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.details dt {
-  color: var(--on-dark-muted);
-  font-size: 14px;
-}
-
-.details dd > * {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  font-size: clamp(17px, 1.4vw, 18px);
-  font-weight: 500;
+/* The phone number is the biggest thing on the page: messaging it is the main action. */
+.number,
+.email {
+  display: block;
+  width: fit-content;
   text-decoration: none;
-  transition: color 0.2s;
+  white-space: nowrap;
 }
 
-.details a:hover {
-  color: var(--amber);
+.number {
+  margin-top: clamp(40px, 6vw, 104px);
+  font-size: clamp(36px, 11.6vw, 200px);
+  font-stretch: 108%;
+  font-weight: 560;
+  line-height: 1.25;
+  letter-spacing: -0.05em;
 }
 
-@media (max-width: 720px) {
-  .buttons {
-    flex-direction: column;
-    width: 100%;
-  }
+.email {
+  margin-top: clamp(16px, 2vw, 32px);
+  padding-block: 12px;
+  font-size: clamp(22px, 3.6vw, 62px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
 
-  .details {
-    flex-basis: 100%;
-    gap: 6px;
-  }
+.number:hover,
+.email:hover {
+  color: var(--mint);
 }
