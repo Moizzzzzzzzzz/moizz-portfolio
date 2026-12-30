@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abdul Moizz | AI agents and custom software</title>
+<meta name="description" content="Abdul Moizz builds voice and WhatsApp agents, CRMs and AI-integrated apps, and keeps them running after launch. White-label AI partner for agencies.">
+<link rel="canonical" href="https://moizzz.dev/"><link rel="icon" href="icon.svg" type="image/svg+xml"><meta name="theme-color" content="#0f0911">
+<meta property="og:type" content="website"><meta property="og:url" content="https://moizzz.dev/"><meta property="og:title" content="Abdul Moizz | AI agents and custom software"><meta property="og:description" content="I listen to your problem, then build the solution as a real product: AI agents, CRMs and custom software."><meta property="og:image" content="https://moizzz.dev/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0911;--ink:#fff;--soft:#e4dce3;--or:#ff6a1f;--line:rgba(255,255,255,.18);--glass:rgba(17,9,18,.74)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px;scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;color-scheme:dark;color:var(--ink);font:400 16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit;text-decoration:none}
+h1,h2{font-weight:600;line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px)}h3{color:#fff;font-size:19px;line-height:1.3;font-weight:600}
+p,li{color:var(--soft)}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px;border-radius:6px}
+.w{width:min(1240px,100% - 2*max(20px,5vw));margin-inline:auto}
+section{padding-block:clamp(72px,13vh,150px)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:6px 7px 6px 22px;border-radius:99px;background:#fff;color:#170d18;font-weight:600;white-space:nowrap}
+.btn i{width:36px;height:36px;border-radius:50%;background:var(--or);display:grid;place-items:center;transition:transform .2s}.btn:hover i{transform:rotate(-45deg)}
+.btn svg{width:16px;stroke:#170d18;fill:none;stroke-width:2.4}
+.btn.o{background:var(--or)}.btn.o i{background:#fff}
+.txt{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:underline;text-decoration-color:var(--or);text-underline-offset:6px;text-decoration-thickness:2px}
+.g{background:var(--glass);border:1px solid var(--line);border-radius:18px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#film{position:fixed;inset:0;z-index:-2;background:radial-gradient(90% 60% at 80% 100%,#4a0a22,transparent),var(--bg)}
+#film canvas{width:100%;height:100%;display:block}
+#shade{position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,9,17,.92),rgba(15,9,17,.68) 60%,rgba(15,9,17,.45));opacity:0}
+body.pj #film canvas,body.pj #shade{display:none}
+body.pj #film{background:radial-gradient(60% 50% at 90% 10%,rgba(214,58,24,.30),transparent),radial-gradient(60% 60% at 0 90%,rgba(140,16,60,.35),transparent),var(--bg)}
+header{position:sticky;top:0;z-index:5;transition:background .25s}header.on{background:var(--bg)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:88px}
+.logo{font-size:20px;font-weight:700;letter-spacing:-.02em}
+nav{display:flex;gap:4px}nav a{padding:12px;font-weight:500;font-size:15px}nav a:hover{color:var(--or)}
+#mb{display:none}
+@media(max-width:960px){header .w{height:72px;gap:10px}#mb{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--glass);color:#fff;order:3}#mb svg{width:18px;stroke:#fff;stroke-width:2}.logo{margin-right:auto}
+nav{display:none;position:absolute;inset:72px 20px auto;flex-direction:column;background:#1a0f1c;border:1px solid var(--line);border-radius:18px;padding:12px}nav.on{display:flex}
+header .btn{min-height:44px;padding:4px 5px 4px 16px;font-size:14px;gap:8px}header .btn i{width:32px;height:32px}}
+</style>
+<div id="film" aria-hidden="true"><canvas id="cv"></canvas></div><div id="shade"></div>
+<header><div class="w"><a class="logo" href="#home">Abdul Moizz</a>
+<nav id="nav" aria-label="Main"><a href="#agents">Agents</a><a href="#services">Services</a><a href="#agencies">For agencies</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/923109326590">WhatsApp me<i><svg viewBox="0 0 16 16"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></i></a>
+<button id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 18 18"><path d="M2 6h14M2 12h14"/></svg></button></div></header>
+
+<main id="v-home">
+<style>
+#home{min-height:calc(100svh - 88px);padding:0 0 28px;display:flex}
+#home .w{display:grid;grid-template:1fr auto/minmax(0,1fr) minmax(0,270px);gap:32px;align-items:center}
+#home h1{font-size:clamp(42px,5.4vw,82px);text-wrap:initial}
+.hi{color:var(--or);font-weight:600;font-size:18px;margin-bottom:12px}
+.lead{font-size:17px;max-width:40ch;margin:22px 0 28px;color:#efe7ee}
+.acts{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.proof{text-align:right;align-self:center}.proof b{display:block;font-size:clamp(22px,2vw,28px);line-height:1.2;font-weight:600;color:#fff;letter-spacing:-.02em;margin-bottom:12px}
+.strip{grid-column:1/-1;border-top:1px solid var(--line);padding-top:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.strip a{font-weight:600;font-size:15px;padding-block:8px}.strip a:hover{color:var(--or)}
+@media(max-width:760px){#home{min-height:calc(100svh - 72px)}#home .w{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding-top:44svh}#home h1{font-size:clamp(38px,11vw,52px)}.hi{font-size:16px;margin-bottom:8px}.lead{margin:14px 0 20px;font-size:16px}.proof{text-align:left;align-self:auto}.proof b{font-size:20px;margin-bottom:6px}.strip{grid-template-columns:1fr 1fr;gap:2px 12px}}
+</style>
+<section id="home"><div class="w"><div><p class="hi">Abdul Moizz, AI engineer and full-stack developer</p><h1>I listen first,<br>then build<br>it for real</h1>
+<p class="lead">Tell me the whole problem and the result you dream of. I turn it into a real, working product: AI agents, CRMs and custom software.</p>
+<div class="acts"><a class="btn o" href="#contact">Start a project<i><svg viewBox="0 0 16 16"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></i></a><a class="txt" href="#agencies">For agencies</a></div></div>
+<p class="proof"><b>7 AI agents I built run daily in production.</b>For an EU company, across voice, WhatsApp and chat.</p>
+<div class="strip"><a href="#services">Voice agents</a><a href="#services">WhatsApp agents</a><a href="#services">CRM and custom software</a><a href="#services">Document AI (RAG)</a></div></div></section>
+
+<style>
+#live{padding-top:22vh}#live .w{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:56px}
+.call{padding:24px}.call header,.call .top{display:flex;justify-content:space-between;font-size:14px;color:var(--soft);margin-bottom:18px}
+.call li{max-width:86%;padding:11px 15px;border-radius:16px 16px 16px 4px;background:rgba(255,255,255,.11);color:#fff;margin-bottom:10px;font-size:15px;line-height:1.5}
+.call li.a{margin-left:auto;background:#fff;color:#170d18;border-radius:16px 16px 4px 16px}
+.call .st{border-top:1px solid var(--line);margin-top:18px;padding-top:16px;color:#fff;font-weight:600;font-size:15px;display:flex;gap:10px;align-items:center}.call .st::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--or)}
+.fig{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:22vh;padding-top:28px;gap:24px}
+.fig dt{font-size:clamp(44px,6vw,80px);line-height:1;font-weight:600;letter-spacing:-.04em}.fig dd{margin-top:10px;color:var(--soft)}
+@media(max-width:760px){#live{padding-top:10vh}#live .w{grid-template-columns:1fr}.fig{grid-template-columns:1fr 1fr;margin-top:0}}
+</style>
+<section id="live"><div class="w"><div><h2>Calls answered, appointments booked</h2><p style="margin:18px 0 28px">This is the kind of call a voice agent handles from start to finish, then confirms on WhatsApp.</p>
+<div class="call g"><p class="top"><span>Appointment setter</span><span>Sample call</span></p><ul><li>Hi, can I book an appointment for Thursday?</li><li class="a">Thursday has 11:30 or 4:00 free. Which works for you?</li><li>4:00, please.</li><li class="a">Done. You're booked for Thursday at 4:00. I've sent a confirmation on WhatsApp.</li></ul><p class="st">Booked, WhatsApp confirmation sent</p></div></div>
+<dl class="fig"><div><dt>7</dt><dd>AI agents running in production</dd></div><div><dt>200+</dt><dd>calls handled</dd></div><div><dt>25+</dt><dd>appointments booked</dd></div><div><dt>5</dt><dd>AI products I designed and shipped myself</dd></div></dl></div></section>
+
+<style>
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16vh}.team>li{padding:28px;display:flex;flex-direction:column;gap:10px}
+.team h3{font-size:clamp(26px,2.6vw,34px);letter-spacing:-.03em;line-height:1.1}.team .ro{color:#ffb088;font-weight:600;font-size:15px}.team .ch{margin-top:auto;padding-top:14px;font-size:14px;color:#fff}
+.team .top1{grid-column:span 2;background:var(--or);border-color:var(--or);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 40px;align-items:end}.top1 *{color:#170d18!important}.top1 h3{font-size:clamp(40px,5vw,64px)}.top1>div{display:grid;gap:10px}.top1 .n{font-size:clamp(72px,10vw,140px);line-height:.85;font-weight:700;letter-spacing:-.06em}.top1 .n small{display:block;font-size:16px;line-height:1.4;letter-spacing:0;font-weight:600;margin-top:14px}
+.team .fr{grid-column:span 2}.team .how{grid-column:1/-1}.how ul{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px}.team .how h3{font-size:22px}
+@media(max-width:960px){.team{grid-template-columns:1fr 1fr;margin-top:40px}.team .fr{grid-column:auto}}
+@media(max-width:640px){.team{grid-template-columns:minmax(0,1fr)}.team>li{padding:22px}.team .top1,.team .how{grid-column:auto}.team .top1,.how ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="agents"><div class="w"><h2 style="max-width:11em">Meet the agents already on the job</h2><p style="max-width:46ch;margin-top:18px">Since August 2026 I've been designing, building and running these 7 agents on contract for an EU company.</p>
+<ul class="team">
+<li class="g top1"><div><h3>Sarah</h3><p class="ro">Appointment setter</p><p>Calls Erasmus coordinators, finds a time that suits them and books the meeting.</p></div><p class="n">25+<small>appointments booked</small></p></li>
+<li class="g"><h3>David</h3><p class="ro">Sales and quotations</p><p>Listens to a coordinator's full problem, suggests a better plan and builds the quotation during the call.</p><p class="ch">Voice</p></li>
+<li class="g"><h3>Nina</h3><p class="ro">Support</p><p>Stays with coordinators and students day and night, and answers their questions whatever the situation.</p><p class="ch">Chat, WhatsApp</p></li>
+<li class="g"><h3>HR agent</h3><p class="ro">Recruiters and service providers</p><p>Supports them from first contact onward, books meetings and sends reminders.</p><p class="ch">Voice, WhatsApp</p></li>
+<li class="g"><h3>Realtor agent</h3><p class="ro">Client acquisition</p><p>Calls property owners, answers their questions with care and turns interest into an appointment.</p><p class="ch">Voice</p></li>
+<li class="g fr"><h3>Fundraiser agent</h3><p class="ro">Founders and investors</p><p>For founders, it takes the full details of the project, suggests how to make the pitch stronger and finds investors who fit. For investors, it learns what they want to back and brings them matching projects.</p></li>
+<li class="g"><h3>Shopify agent</h3><p class="ro">Online stores</p><p>Contacts customers to confirm their orders before anything ships.</p><p class="ch">Voice, WhatsApp</p></li>
+<li class="g how"><h3>How I built them</h3><ul><li>Scoped each system with the team and planned the milestones</li><li>LangGraph and FastAPI, with RAG for company knowledge</li><li>Vapi voice and WhatsApp Cloud API, connected to scheduling and Supabase</li><li>Deployed with Docker, then monitored and fixed in production</li></ul></li></ul></div></section>
+
+<style>
+.split{display:grid;grid-template-columns:1.4fr 1fr;gap:24px 64px;align-items:end;margin-bottom:44px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.three>li{padding:26px}.three h3{margin-bottom:10px;color:#fff}.three p+p{margin-top:12px;color:#fff;font-size:15px}
+.note{margin-top:26px;color:#fff;font-weight:500}
+@media(max-width:960px){.three{grid-template-columns:1fr 1fr}}@media(max-width:640px){.three,.split{grid-template-columns:minmax(0,1fr)}.split{margin-bottom:28px}.three>li{padding:22px}}
+</style>
+<section id="services"><div class="w"><div class="split"><h2>What I build for businesses</h2><p>AI where it saves real time, and solid software everywhere else.</p></div>
+<ul class="three">
+<li class="g"><h3>AI voice agents</h3><p>Answer calls 24/7, book appointments, qualify leads, and hand off to a human when needed.</p></li>
+<li class="g"><h3>WhatsApp and chat agents</h3><p>Answer questions, chase follow-ups, confirm orders and collect information in WhatsApp or on your website.</p></li>
+<li class="g"><h3>CRM and custom software</h3><p>CRMs, internal tools and dashboards built around how your team actually works.</p></li>
+<li class="g"><h3>AI-integrated apps</h3><p>Web apps with AI built in: assistants, smart search, document analysis and automated reports.</p></li>
+<li class="g"><h3>Workflow automation</h3><p>Less repetitive work: data entry, invoice processing, lead qualification, reminders and reporting.</p></li>
+<li class="g"><h3>Document AI (RAG)</h3><p>Assistants that answer from your documents and show the source and page behind each answer.</p></li></ul>
+<p class="note">Every system ships with monitoring, alerts and a handover, so it keeps working after launch.</p></div></section>
+
+<style>
+.steps{margin:14vh 0;display:grid;gap:12px}.steps li{width:max-content;max-width:100%;padding:13px 22px;border-radius:99px;color:#fff;font-weight:600}
+.steps li:nth-child(2){margin-left:9%}.steps li:nth-child(3){margin-left:22%}.steps li:nth-child(4){margin-left:42%}.steps li:nth-child(5){margin-left:60%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.two>div{padding:30px}.two h3{margin-bottom:14px}.ticks li{padding:11px 0 11px 28px;border-top:1px solid var(--line);position:relative}.ticks li::before{content:"";position:absolute;left:2px;top:18px;width:12px;height:6px;border:solid var(--or);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.two>div{padding:22px}.steps{margin:40px 0}.steps li:nth-child(n){margin-left:0;border-radius:18px;font-size:15px}.steps li:nth-child(even){margin-left:auto}}
+</style>
+<section id="agencies"><div class="w"><div class="split" style="margin:0"><h2>Your clients ask for AI. I build it under your brand.</h2><p>You keep the client and the brand. I scope, build, test and deliver the AI part, and stay on for support.</p></div>
+<ol class="steps"><li class="g">You bring the client need</li><li class="g">We scope it together</li><li class="g">I build and test on real data</li><li class="g">You deliver under your brand</li><li class="g">I support it after launch</li></ol>
+<div class="two"><div class="g"><h3>What you can sell with me</h3><ul class="ticks"><li>Voice receptionists and booking for clinics, real estate, salons and service businesses</li><li>WhatsApp agents for support, follow-ups and order confirmation</li><li>AI for online stores, including "where is my order?" support</li><li>CRMs and internal tools with AI built in</li><li>Document assistants for law firms, consultancies and education</li></ul></div>
+<div class="g"><h3>How we work together</h3><ul class="ticks"><li>NDA and white-label: your brand, your client relationship</li><li>Fixed-price projects with clear milestones, or a monthly retainer</li><li>I never contact your clients directly</li><li>Regular progress updates and a documented handover</li></ul><a class="btn o" style="margin-top:24px" href="https://wa.me/923109326590?text=Hi%20Moizz%2C%20I%20run%20an%20agency%20and%20want%20to%20talk%20about%20a%20partnership.">Talk about a partnership<i><svg viewBox="0 0 16 16"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></i></a></div></div></div></section>
+
+
+<style>
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{display:flex;flex-direction:column;overflow:hidden}.card:hover{border-color:var(--or)}
+.pic{height:230px;padding:26px 26px 0;background:linear-gradient(130deg,#5a1030,#b52a2a 70%,#ff6a1f);overflow:hidden}.pic div{background:#fff;color:#1a0f1c;border-radius:12px 12px 0 0;height:100%;padding:18px;font-size:14px;line-height:1.5}
+.pic p{color:#1a0f1c}.pic b{font-weight:600}.pic em{font-style:normal;display:inline-block;background:#ffe3d4;color:#8a2c00;border-radius:6px;padding:2px 8px;font-size:13px;margin-top:8px}.pic .r{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #ece4ea}
+.card .b{padding:24px}.card .b p{margin:8px 0 14px}.tags{color:#fff;font-size:14px}
+.cap{font-size:14px;margin:18px 0 26px}
+@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}.pic{padding:20px 20px 0;height:215px}}
+</style>
+<section id="work"><div class="w"><div class="split"><h2>Selected work</h2><p>Client systems and my own AI products, designed and shipped end to end.</p></div>
+<div class="cards">
+<a class="card g" href="#projects"><div class="pic"><div><p><b>Today's tasks</b></p><p class="r"><span>File sales tax return</span><b>Assigned</b></p><p class="r"><span>Reply to client query</span><b>Due today</b></p><p class="r"><span>Prepare audit papers</span><b>In review</b></p></div></div><div class="b"><h3>Accounting firm software</h3><p>Task reminders, assignment and client queries in one place for a CA firm.</p><span class="tags">Client work, internal tool</span></div></a>
+<a class="card g" href="#projects"><div class="pic"><div><p><b>Clients</b></p><p class="r"><span>New lead, website</span><b>Call today</b></p><p class="r"><span>Proposal sent</span><b>Follow up Friday</b></p><p class="r"><span>Contract signed</span><b>Onboarding</b></p></div></div><div class="b"><h3>Private company CRM</h3><p>A CRM of their own, shaped around how the company works with its clients.</p><span class="tags">Client work, custom CRM</span></div></a>
+<a class="card g" href="#projects"><div class="pic"><div><p>Hi, you ordered a black hoodie, size L. Shall we ship it?</p><p style="text-align:right;margin:10px 0"><b>Yes, confirm it</b></p><p>Thanks. Your order is confirmed.</p><em>Order verified</em></div></div><div class="b"><h3>Shopify order system</h3><p>Confirms store orders by voice and WhatsApp before they ship.</p><span class="tags">Client work, voice, WhatsApp</span></div></a>
+<a class="card g" href="#projects"><div class="pic"><div><p><b>What is the notice period?</b></p><p style="margin-top:6px">Either party may end the agreement with 30 days' written notice.</p><em>services-agreement.pdf, page 7</em></div></div><div class="b"><h3>DocuMind</h3><p>A research assistant that cites the source file and page behind each answer.</p><span class="tags">RAG, FastAPI, React, FAISS</span></div></a>
+</div>
+<p class="cap">Panels are illustrations with sample data, not screenshots.</p><a class="btn" href="#projects">See all projects<i><svg viewBox="0 0 16 16"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></i></a></div></section>
+
+<style>
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:20vh}.four li{border-top:2px solid var(--or);padding-top:18px}.four h3{color:#fff;margin-bottom:8px;font-size:22px}
+.stack{margin-top:96px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.stack div{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}.stack dt{font-weight:600}.stack dd{color:var(--soft)}
+@media(max-width:900px){.four{grid-template-columns:1fr 1fr;margin-top:36px}.stack{grid-template-columns:minmax(0,1fr);margin-top:64px}}@media(max-width:480px){.four{grid-template-columns:minmax(0,1fr)}.stack div{grid-template-columns:104px minmax(0,1fr)}}
+</style>
+<section id="process"><div class="w"><h2 style="max-width:11em">From problem to a system that keeps running</h2>
+<ol class="four"><li><h3>Listen</h3><p>Your whole problem, your users and the result you want.</p></li><li><h3>Plan</h3><p>Milestones and the simplest system that works.</p></li><li><h3>Build and test</h3><p>On real data, with test calls and prompt regression tests.</p></li><li><h3>Deploy and monitor</h3><p>Logs, alerts and success-rate dashboards, then improve.</p></li></ol>
+<dl class="stack"><div><dt>AI and agents</dt><dd>LangGraph, LangChain, RAG, Vapi, ElevenLabs, agent evaluation</dd></div><div><dt>Backend</dt><dd>Python, FastAPI, Supabase (Postgres)</dd></div><div><dt>Frontend</dt><dd>Next.js, React</dd></div><div><dt>Integrations</dt><dd>WhatsApp Cloud API, Shopify, calendars and CRMs</dd></div><div><dt>Production</dt><dd>Docker, GitHub Actions (CI/CD)</dd></div><div><dt>Monitoring</dt><dd>LangSmith, Langfuse, Sentry, pytest, Playwright</dd></div><div><dt>Security</dt><dd>JWT auth, Row Level Security, rate limiting, input validation, prompt-injection protection</dd></div></dl></div></section>
+
+<style>
+#about .w{display:grid;grid-template-columns:1fr 1fr;gap:64px}#about p.l{font-size:18px;margin-top:22px;max-width:46ch}
+.tl li{padding:20px 0;border-top:1px solid var(--line)}.tl small{font-size:14px;color:#ffb088;font-weight:600}.tl h3{margin:4px 0}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-weight:600;font-size:18px}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--or);font-size:26px;line-height:1}details[open] summary::after{content:"\2212"}details p{padding-bottom:22px;max-width:60ch}
+#faq .w{display:grid;grid-template-columns:1fr 1.5fr;gap:48px}
+@media(max-width:860px){#about .w,#faq .w{grid-template-columns:minmax(0,1fr);gap:36px}}
+</style>
+<section id="about"><div class="w"><div><h2>I turn ideas into software that runs in production</h2><p class="l">I'm an AI engineer and full-stack developer from Islamabad, Pakistan, working with teams and clients worldwide.</p><p class="l">I care about the last 10% of a project: testing on real data, monitoring, and making sure the system still works months after launch.</p></div>
+<ul class="tl g" style="padding:6px 26px"><li style="border:0"><small>Aug 2026 to present</small><h3>AI Engineer (contract)</h3><p>EU company, remote. 7 AI agents in production.</p></li><li><small>Apr 2025 to present</small><h3>AI Engineer and Project Lead</h3><p>Freelance. Scoping, architecture, build and deployment for clients.</p></li><li><small>In progress</small><h3>BS Data Science</h3><p>Virtual University of Pakistan.</p></li><li><small>Certifications</small><h3>AI and Data Science, KPSDP</h3><p>Nov 2025. Project Management Essentials, Oct 2026.</p></li></ul></div></section>
+<section id="faq"><div class="w"><h2>Common questions</h2><div>
+<details open><summary>Do you work with agencies under NDA?</summary><p>Yes. I work white-label under your brand, and I never contact your clients directly.</p></details>
+<details><summary>How do you price projects?</summary><p>Fixed price with clear milestones, or a monthly retainer. Message me with what you need and we scope it together first.</p></details>
+<details><summary>What happens after launch?</summary><p>Every system ships with monitoring, alerts and a documented handover, and I stay on for support.</p></details>
+<details><summary>Can the agent pass a call to a person?</summary><p>Yes. Voice agents can hand off to a human when needed.</p></details></div></div></section>
+</main>
+
+<style>
+#v-projects[hidden],#v-home[hidden]{display:none}
+#v-projects .hd{padding:9vh 0 7vh;max-width:760px}#v-projects .hd h1{font-size:clamp(40px,6vw,72px)}#v-projects .hd p{font-size:18px;margin-top:18px;max-width:52ch}
+.pg{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;padding-bottom:72px}.pg h2{font-size:26px}
+.pg article{padding:26px 0;border-top:1px solid var(--line)}.pg article h3{font-size:24px;letter-spacing:-.02em;margin-bottom:8px}.pg article p{max-width:66ch}.pg article .tags{display:block;margin-top:12px;color:#ffb088}
+@media(max-width:760px){.pg{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
+<main id="v-projects" hidden><div class="w"><div class="hd"><h1>Projects</h1><p>Software I've built for clients, and AI products I designed and shipped myself.</p></div>
+<div class="pg"><h2>Client work</h2><div>
+<article><h3>Accounting firm software</h3><p>Daily task reminders, task assignment to team members, and client queries in one place for a CA firm.</p><span class="tags">Internal tool</span></article>
+<article><h3>Private company CRM</h3><p>Private CRMs for companies, built around their own clients and way of working.</p><span class="tags">Custom CRM</span></article>
+<article><h3>AI lead qualifier</h3><p>Qualifies incoming leads for study-visa consultants and hands them to a counselor.</p><span class="tags">Lead qualification</span></article>
+<article><h3>Shopify order system</h3><p>Confirms orders by voice and WhatsApp before shipping.</p><span class="tags">Voice, WhatsApp, Shopify</span></article>
+<article><h3>Document and email agents</h3><p>Agents for document intelligence and email automation.</p><span class="tags">Automation</span></article></div></div>
+<div class="pg"><h2>My AI products</h2><div>
+<article><h3>DocuMind</h3><p>Multi-document research assistant that cites the source file and page. If one model fails, it falls back from Gemini to Groq to OpenRouter. Runs in Docker on DigitalOcean with rate limiting. Built in 6 weeks.</p><span class="tags">FastAPI, React, LangChain, FAISS, HuggingFace</span></article>
+<article><h3>AutoAnalyst</h3><p>Upload a CSV and get a full analysis. An orchestrator runs data exploration, statistics and ML agents, with three layers of failure handling: retry, fall back, then skip and log. Built in 4 weeks.</p><span class="tags">LangGraph, FastAPI, Docker, CI/CD</span></article>
+<article><h3>LexAI</h3><p>Upload an MSA, NDA, SLA or SOW. It extracts clauses, flags risks as critical, high or medium, cites the section and suggests revision language. Built in 3 weeks.</p><span class="tags">RAG, agents</span></article>
+<article><h3>Aura-Code</h3><p>An autonomous coding agent that runs code in an isolated Docker sandbox, reads the errors and fixes its own bugs.</p><span class="tags">LangGraph, FastMCP, Groq, Llama 3.3 70B</span></article>
+<article><h3>AutoDev Studio</h3><p>A multi-agent app builder. One agent plans while others write the frontend and backend in parallel. Code streams into a browser sandbox and downloads as a ZIP.</p><span class="tags">React, Next.js, FastAPI, multi-agent</span></article></div></div></div></main>
+
+<style>
+#contact{padding-top:20vh}.big{display:grid;grid-template-columns:1fr 1fr;font-size:clamp(38px,6.6vw,92px);font-weight:700;line-height:1.02;letter-spacing:-.04em}.big span:last-child{grid-column:2;margin-top:.5em}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:9vh 0 36px}.pick a{padding:24px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:600;font-size:18px}.pick a:hover{background:var(--or);color:#170d18}.pick svg{width:20px;flex:none;stroke:currentColor;fill:none;stroke-width:2}
+.ct{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:20px}.ct a{display:block;color:#fff;font-weight:600;font-size:clamp(17px,1.7vw,21px);padding-block:6px;overflow-wrap:anywhere}.ct a:hover{color:var(--or)}
+footer{background:rgba(10,5,11,.88);padding:40px 0;font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}
+@media(max-width:760px){.big,.pick,.ct{grid-template-columns:minmax(0,1fr)}.big span:last-child{grid-column:1;margin-top:0}.pick{gap:10px;margin:36px 0}.pick a{padding:18px 20px}}
+</style>
+<section id="contact"><div class="w"><h2 class="big"><span>Tell me the problem.</span><span>I'll build the solution.</span></h2>
+<p style="margin-top:28px">Pick one and WhatsApp opens with the message started.</p>
+<div class="pick" style="margin-top:20px"><a class="g" href="https://wa.me/923109326590?text=Hi%20Moizz%2C%20I%20need%20an%20AI%20agent%20for%20my%20business.">I need an AI agent<svg viewBox="0 0 16 16"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></a><a class="g" href="https://wa.me/923109326590?text=Hi%20Moizz%2C%20I%20need%20a%20CRM%20or%20custom%20software.">I need a CRM or software<svg viewBox="0 0 16 16"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></a><a class="g" href="https://wa.me/923109326590?text=Hi%20Moizz%2C%20I%20run%20an%20agency%20and%20want%20an%20AI%20partner.">I run an agency<svg viewBox="0 0 16 16"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></a></div>
+<div class="ct"><p>WhatsApp<a href="https://wa.me/923109326590">+92 310 9326590</a></p><p>Email<a href="mailto:abdulmoizzz2005@gmail.com">abdulmoizzz2005@gmail.com</a></p><p>LinkedIn<a href="https://www.linkedin.com/in/moizzdev/">linkedin.com/in/moizzdev</a></p></div></div></section>
+<footer><div class="w"><p>Abdul Moizz, Islamabad, Pakistan</p><p>The man in the background is an AI-generated character, not a photo of me.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),cv=$('cv'),cx=cv.getContext('2d'),shade=$('shade');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// d = every frame, m = phones: every second frame, cropped to the portrait
+const SETS={d:{n:159,w:1280,h:720},m:{n:80,w:600,h:720}};
+let set='',imgs=[],cur=0,last=-1,W=0,H=0,run=false;
+const ready=i=>imgs[i]&&imgs[i].complete&&imgs[i].naturalWidth;
+const load=k=>{set=k;imgs=[];last=-1;const n=SETS[k].n,order=[],seen=new Set();
+  // coarse frames first, so scrolling works before everything has arrived
+  for(const s of still?[n]:[16,8,4,2,1])for(let i=0;i<n;i+=s)if(!seen.has(i)){seen.add(i);order.push(i)}
+  const a=imgs,next=()=>{if(a!==imgs||!order.length)return;const i=order.shift(),im=new Image();im.onload=()=>{a[i]=im;last=-1;kick();next()};im.onerror=next;im.src='d/'+(k==='m'?i*2:i)+'.webp'};
+  for(let j=0;j<6;j++)next()};
+const near=f=>{for(let d=0;d<SETS[set].n;d++){if(ready(f-d))return f-d;if(ready(f+d))return f+d}return -1};
+const draw=()=>{const s=SETS[set],i=near(Math.round(cur*(s.n-1)));if(i<0||i===last)return;last=i;
+  cx.clearRect(0,0,W,H);
+  if(set==='m'){const k=Math.max(W/s.w,H*.70/s.h),w=s.w*k,h=s.h*k,y=H*.045;cx.drawImage(imgs[i],370,0,s.w,s.h,(W-w)/2,y,w,h);
+    cx.globalCompositeOperation='destination-in';const g=cx.createLinearGradient(0,y,0,y+h);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.08,'#000');g.addColorStop(.62,'#000');g.addColorStop(1,'rgba(0,0,0,0)');cx.fillStyle=g;cx.fillRect(0,0,W,H);cx.globalCompositeOperation='source-over'}
+  else{const k=Math.max(W/s.w,H/s.h),w=s.w*k,h=s.h*k;cx.drawImage(imgs[i],(W-w)/2,(H-h)/2,w,h)}};
+const goal=()=>still?0:Math.min(1,Math.max(0,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)));
+const tick=()=>{const g=goal();cur+=(g-cur)*.14;if(Math.abs(g-cur)<.0008)cur=g;draw();
+  shade.style.opacity=Math.min(.84,Math.max(0,scrollY/innerHeight-.25));document.querySelector('header').classList.toggle('on',scrollY>40);
+  if(cur!==g)requestAnimationFrame(tick);else run=false};
+const kick=()=>{if(!run){run=true;requestAnimationFrame(tick)}};
+const size=()=>{const r=Math.min(devicePixelRatio||1,1.5),w=innerWidth,h=$('film').clientHeight;W=cv.width=Math.round(w*r);H=cv.height=Math.round(h*r);last=-1;const k=w/h<.8?'m':'d';if(k!==set)load(k);kick()};
+addEventListener('scroll',kick,{passive:true});addEventListener('resize',size);
+const menu=on=>{$('nav').classList.toggle('on',on);$('mb').setAttribute('aria-expanded',on)};
+$('mb').onclick=()=>menu(!$('nav').classList.contains('on'));
+addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+// #projects is its own view; every other hash is a section of the page
+const route=()=>{const h=location.hash.slice(1),p=h==='projects';const was=$('v-projects').hidden;
+  if(h!=='contact'){$('v-home').hidden=p;$('v-projects').hidden=!p;document.body.classList.toggle('pj',p)}
+  menu(false);if(p)scrollTo({top:0,behavior:'instant'});else if(h==='home')scrollTo({top:0});else if(h&&$(h))$(h).scrollIntoView({behavior:was?'smooth':'instant'});last=-1;kick()};
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();route()}});
+size();route();
+}
+</script></body></html>

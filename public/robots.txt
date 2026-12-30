@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moizzz.dev/sitemap.xml
